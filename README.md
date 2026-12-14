@@ -118,6 +118,8 @@ The exception categories may overlap because a single customer record can contai
 
 The remaining **785 records (78.50%)** had no flagged exceptions under the validation checks performed. This does not necessarily mean that every field in those records is error-free.
 
+Some signup dates contain ambiguous day/month formats. Date conversion follows the SQL parsing order. Where the original date format cannot be established, the converted date should be treated as provisional and verified against the source system before business use.
+
 ## 8. Data Standardization Results
 
 A separate standardized table was created to improve consistency in selected customer attributes while preserving the original source data.
